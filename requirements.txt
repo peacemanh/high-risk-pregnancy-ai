@@ -1,0 +1,47 @@
+# Core frameworks
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LangChain and RAG
+langchain
+langchain-community
+langchain-text-splitters
+langchain_huggingface
+langchain-chroma
+
+# Vector Database
+chromadb
+
+# Embeddings & ML
+sentence-transformers
+transformers
+torch
+torchvision
+numpy
+
+# PDF Processing
+pypdf2
+pdfplumber
+
+# LLM & API
+ollama
+requests
+httpx
+
+# Utilities
+python-multipart
+python-dotenv
+tenacity
+cachetools
+
+# Logging
+loguru
+
+# Testing
+pytest
+pytest-asyncio
+
+# Additional (from your original)
+app

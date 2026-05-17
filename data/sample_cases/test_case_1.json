@@ -1,0 +1,21 @@
+{
+  "case_id": "TEST001",
+  "demographics": {
+    "age": 34,
+    "gestational_weeks": 32,
+    "parity": "G2P1"
+  },
+  "vital_signs": {
+    "blood_pressure_systolic": 165,
+    "blood_pressure_diastolic": 105,
+    "heart_rate": 95
+  },
+  "symptoms": ["severe headache", "visual disturbances", "right upper quadrant pain"],
+  "lab_results": {
+    "platelets": 95000,
+    "proteinuria": "+3",
+    "liver_enzymes": {"AST": 120, "ALT": 110}
+  },
+  "medical_history": ["chronic hypertension"],
+  "medications": ["labetalol 200mg BID"]
+}

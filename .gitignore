@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Chroma DB
+chroma_db/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
